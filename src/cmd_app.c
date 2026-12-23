@@ -9,7 +9,7 @@ static void print_usage(void) {
     fprintf(stderr, "  exit <code>\n");
     fprintf(stderr, "      使主应用以指定退出码退出\n");
     fprintf(stderr, "  reload_list\n");
-    fprintf(stderr, "      重新从磁盘扫描并刷新应用列表\n\n");
+    fprintf(stderr, "      通知主程序刷新应用列表\n\n");
     fprintf(stderr, "code 可选值 (数字或名称):\n");
     enum_print_options(exitcode_map);
 }
